@@ -1,6 +1,6 @@
-﻿![](Aspose.Words.a9cc72ff-433b-457e-b702-898dc80599aa.001.png)
+﻿![png](Aspose.Words.a9cc72ff-433b-457e-b702-898dc80599aa.001.png)
 
-PHARMACY MIS PROJECT ![](Aspose.Words.a9cc72ff-433b-457e-b702-898dc80599aa.002.png)DOCUMENTATION 
+PHARMACY MIS PROJECT ![png](Aspose.Words.a9cc72ff-433b-457e-b702-898dc80599aa.002.png)DOCUMENTATION 
 
 Mahdi Madadi & Mujtaba Haidari KU-CSI   
 
@@ -112,7 +112,7 @@ This product aimed toward a person who don’t want to do paper work anymore, be
 
 Pharmacy MIS should support this use case: 
 
-![](Aspose.Words.a9cc72ff-433b-457e-b702-898dc80599aa.003.jpeg)
+![jpeg](Aspose.Words.a9cc72ff-433b-457e-b702-898dc80599aa.003.jpeg)
 
 3. **User Characteristics:**
 
@@ -219,40 +219,40 @@ I will represent my system in graphical form via Class, Activity, Sequence, Coll
 
 1. **Class Diagram**
 
-![](Aspose.Words.a9cc72ff-433b-457e-b702-898dc80599aa.004.jpeg)
+![jpeg](Aspose.Words.a9cc72ff-433b-457e-b702-898dc80599aa.004.jpeg)
 
 2. **Activity Diagram**
 
-![](Aspose.Words.a9cc72ff-433b-457e-b702-898dc80599aa.005.jpeg)
+![jpeg](Aspose.Words.a9cc72ff-433b-457e-b702-898dc80599aa.005.jpeg)
 
 3. **Sequence Diagram:**
 1. **Login Sequence diagram**
 
-![](Aspose.Words.a9cc72ff-433b-457e-b702-898dc80599aa.006.jpeg)
+![jpeg](Aspose.Words.a9cc72ff-433b-457e-b702-898dc80599aa.006.jpeg)
 
 2. **Search Sequence diagram**
 
-![](Aspose.Words.a9cc72ff-433b-457e-b702-898dc80599aa.007.jpeg)
+![jpeg](Aspose.Words.a9cc72ff-433b-457e-b702-898dc80599aa.007.jpeg)
 
 3. **Sell Sequence diagram**
 
-![](Aspose.Words.a9cc72ff-433b-457e-b702-898dc80599aa.008.jpeg)
+![jpeg](Aspose.Words.a9cc72ff-433b-457e-b702-898dc80599aa.008.jpeg)
 
 4. **Report Sequence diagram**
 
-![](Aspose.Words.a9cc72ff-433b-457e-b702-898dc80599aa.009.jpeg)
+![jpeg](Aspose.Words.a9cc72ff-433b-457e-b702-898dc80599aa.009.jpeg)
 
 4. **Collaboration Diagram**
 
-![](Aspose.Words.a9cc72ff-433b-457e-b702-898dc80599aa.010.jpeg)
+![jpeg](Aspose.Words.a9cc72ff-433b-457e-b702-898dc80599aa.010.jpeg)
 
 5. **State Machine Diagram**
 
-![](Aspose.Words.a9cc72ff-433b-457e-b702-898dc80599aa.011.jpeg)
+![jpeg](Aspose.Words.a9cc72ff-433b-457e-b702-898dc80599aa.011.jpeg)
 
 6. **Deployment Diagram**
 
-![](Aspose.Words.a9cc72ff-433b-457e-b702-898dc80599aa.012.jpeg)
+![jpeg](Aspose.Words.a9cc72ff-433b-457e-b702-898dc80599aa.012.jpeg)
 
 0. **Pages Introduction:** 
 
@@ -262,25 +262,25 @@ Below is a brief introduction about each page in the Pharmacy\_MIS application.
 
 This is the first page of the application, without login no one can access to functionality of the system without entering a correct username and password. Also, many validation functions applied for input fields in this page. 
 
-![](Aspose.Words.a9cc72ff-433b-457e-b702-898dc80599aa.013.jpeg)
+![jpeg](Aspose.Words.a9cc72ff-433b-457e-b702-898dc80599aa.013.jpeg)
 
 2. **Home Page**
 
 Once the client entered correct username and password, home page will open to use. In this page client can search medicine and also there is a table which shows information about medicne. Also, from here client can go to other pages through the menubar. 
 
-![](Aspose.Words.a9cc72ff-433b-457e-b702-898dc80599aa.014.jpeg)
+![jpeg](Aspose.Words.a9cc72ff-433b-457e-b702-898dc80599aa.014.jpeg)
 
 3. **Add New Medicine Page**
 
 In this page client can add the information of the new medicine into the system. Online purchasing doesn’t work in the region that this pharmacy is located, so first client purchase medicine from market then add them to the system. 
 
-![](Aspose.Words.a9cc72ff-433b-457e-b702-898dc80599aa.015.jpeg)
+![jpeg](Aspose.Words.a9cc72ff-433b-457e-b702-898dc80599aa.015.jpeg)
 
 4. **Sell Medicine Page**
 
 This page is for recording the information about medicine which client sell them daily. It means each medicine which sold, client must save its information in the system trought this page. 
 
-![](Aspose.Words.a9cc72ff-433b-457e-b702-898dc80599aa.016.jpeg)
+![jpeg](Aspose.Words.a9cc72ff-433b-457e-b702-898dc80599aa.016.jpeg)
 
 5. **Create Report Page**
 
@@ -288,7 +288,7 @@ Client can create monthly financial report through this page. User select a date
 
 Also here is a table which show the *generic name, commercial name, expire date* and *amount* of the medicine which will become expire soon. According to the number of short term medicine a notification number will appear in the report menu button, and it will encrease if more medicine have expire date less than 2 months. 
 
-![](Aspose.Words.a9cc72ff-433b-457e-b702-898dc80599aa.017.jpeg)
+![jpeg](Aspose.Words.a9cc72ff-433b-457e-b702-898dc80599aa.017.jpeg)
 
 6. **Owed Customer Page**
 
@@ -296,17 +296,17 @@ In this page client can see only those customers who is owed to the pharmacy, al
 
 There is not much information about the customers especially the address because the pharmacist won’t lend medicine to anyone. He will lend only to person who is relative and trust them for that only the phone number is enough. It was one of the client orders. 
 
-![](Aspose.Words.a9cc72ff-433b-457e-b702-898dc80599aa.018.jpeg)
+![jpeg](Aspose.Words.a9cc72ff-433b-457e-b702-898dc80599aa.018.jpeg)
 
 **6.6 Developers Page**
 
 This page is a short autobiography about developers of this system. 
 
-![](Aspose.Words.a9cc72ff-433b-457e-b702-898dc80599aa.019.jpeg)
+![jpeg](Aspose.Words.a9cc72ff-433b-457e-b702-898dc80599aa.019.jpeg)
 
 **7.0 Database Schema**
 
-![](Aspose.Words.a9cc72ff-433b-457e-b702-898dc80599aa.020.jpeg)
+![jpeg](Aspose.Words.a9cc72ff-433b-457e-b702-898dc80599aa.020.jpeg)
 
 **Figure 1. Database Relational Model Exported from PhpMyAdmin.** 
 
